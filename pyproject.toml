@@ -1,0 +1,14 @@
+[project]
+name = "ComfyUI-Dynamic-Combo"
+description = "Generates runtime dynamic combo/dropdown choices from multiline text boxes, compatible with variable Set/Get node routing."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/gh055/ComfyUI-Dynamic-Combo"
+
+[tool.comfy]
+PublisherId = "gh055"
+DisplayName = "Dynamic Text-to-Combo Generator"
+Icon = ""
