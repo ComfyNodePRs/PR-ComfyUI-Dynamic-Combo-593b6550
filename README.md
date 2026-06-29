@@ -34,5 +34,8 @@ To use this node to remote-control a strict dropdown (COMBO) selector field on a
 5. Go to your destination target node. Right-click the node and choose "Convert widget to input" for the dropdown field you want to override.
 6. Place a corresponding `Get Node` and link its output wire directly into that newly exposed input slot.
 
+## Example
+<img width="1130" height="444" alt="image" src="https://github.com/user-attachments/assets/674ef92d-f713-4db5-8432-c957ba3affce" />
+
 ## License
 Distributed under the MIT License. See `LICENSE` for more details.
